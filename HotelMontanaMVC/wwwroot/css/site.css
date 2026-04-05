@@ -1,0 +1,23 @@
+body {
+    background-color: #f4f4f4;
+}
+
+.titulo {
+    color: #2c5e1a;
+    font-weight: bold;
+}
+
+#infoExtra {
+    display: none;
+    color: green;
+    font-weight: bold;
+}
+
+.img-galeria {
+    transition: transform 0.3s;
+    margin-bottom: 10px;
+}
+
+    .img-galeria:hover {
+        transform: scale(1.1);
+    }
